@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Solid composer panel",
+    "description": "Makes the Seaglass composer panel opaque so the wallpaper and gradient no longer show through the input field."
+  }
+}

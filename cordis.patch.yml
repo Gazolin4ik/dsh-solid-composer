@@ -1,0 +1,3 @@
+- insert:
+    - id: solid-composer
+      name: '@local/solid-composer'
